@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedFocus - Study & Wellness for Medics</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">MedFocus</div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active" data-section="home">🏠 Home</a></li>
+                <li><a href="#study" class="nav-link" data-section="study">📖 Study</a></li>
+                <li><a href="#relax" class="nav-link" data-section="relax">🌿 Play Game</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        
+        <section id="home" class="content-section active">
+            <div class="hero">
+                <div class="hero-text">
+                    <h1>You’re doing your best. One step closer today.</h1>
+                    <p>Focus, study, and rest — balance is key.</p>
+                </div>
+                <div class="hero-icon">
+                    <svg width="120" height="120" viewBox="0 0 24 24" fill="none" stroke="#76c893" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M20.42 4.58a5.4 5.4 0 0 0-7.65 0l-.77.78-.77-.78a5.4 5.4 0 0 0-7.65 0C1.46 6.7 1.33 10.28 4 13l8 8 8-8c2.67-2.72 2.54-6.3.42-8.42z"></path>
+                        <path d="M12 5.3a5.4 5.4 0 0 1 7.65 7.65L12 20.6l-7.65-7.65A5.4 5.4 0 0 1 12 5.3z" opacity="0.2"></path>
+                    </svg>
+                </div>
+            </div>
+
+            <div class="card-grid">
+                <div class="card">
+                    <div class="card-icon">🧠</div>
+                    <h3>Study Time</h3>
+                    <!-- <p>Biology • Chemistry • Physics • Medical Exams</p> -->
+                    <button class="btn btn-primary" onclick="navigateTo('study')">Start Studying</button>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🎮</div>
+                    <h3>Play Game</h3>
+                    <!-- <p>Music • Breathing • Eye rest</p> -->
+                    <button class="btn btn-secondary" onclick="navigateTo('relax')">Take a Break</button>
+                </div>
+                <!-- <div class="card">
+                    <div class="card-icon">⏱️</div>
+                    <h3>Focus Timer</h3>
+                    <p>Pomodoro-style study timer</p>
+                    <button class="btn btn-primary" onclick="navigateTo('timer')">Start Timer</button>
+                </div> -->
+            </div>
+        </section>
+
+        <section id="study" class="content-section">
+            <div class="card">
+                    <div class="card-icon">⏱️</div>
+                    <h3>Focus Timer</h3>
+                    <p>Pomodoro-style study timer</p>
+                    <button class="btn btn-primary" onclick="navigateTo('timer')">Start Timer</button>
+                </div>
+        </section>
+
+        <section id="relax" class="content-section">
+            <div class="card-grid">
+                <div class="card">
+                    <div class="card-icon">⌨️</div>
+                    <h3>Keyboard Hero</h3>
+                    <p>By: Jake Albaugh</p>
+                    <!-- <button class="btn btn-primary" onclick="navigateTo('study')">Play</button> -->
+                    <button class="btn btn-primary"><a href="Keyboard Hero.html" class="btn-link">Play</a></button>
+                </div>
+                <div class="card">
+                    <div class="card-icon">₪</div>
+                    <h3>Tilting Maze</h3>
+                    <p>By: Hunor Marton Borbely</p>
+                    <!-- <button class="btn btn-primary" onclick="navigateTo('study')">Play</button> -->
+                    <button class="btn btn-primary"><a href="Tilting Maze.html" class="btn-link">Play</a></button>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🎴</div>
+                    <h3>Memory Card Game</h3>
+                    <p>By: CodingNepal</p>
+                    <!-- <button class="btn btn-primary" onclick="navigateTo('study')">Play</button> -->
+                    <button class="btn btn-primary"><a href="/Project/for tacky/Memory Cards Game [Demo 1]/Memory Card Game.html" class="btn-link">Play</a></button>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🎴</div>
+                    <h3>Memory Card Game ver 2</h3>
+                    <p>By: CodingNepal</p>
+                    <!-- <button class="btn btn-primary" onclick="navigateTo('study')">Play</button> -->
+                    <button class="btn btn-primary"><a href="/Memory Cards Game [Demo 2]/Memory Card Game ver 2.html" class="btn-link">Play</a></button>
+                </div>
+                <div class="card">
+                    <div class="card-icon">😵̷̊̊̊̊̊</div>
+                    <h3>hangman</h3>
+                    <p>By: CodingNepal</p>
+                    <!-- <button class="btn btn-primary" onclick="navigateTo('study')">Play</button> -->
+                    <button class="btn btn-primary"><a href="/build-hangman-game-html-javascript/Hangman Game/index.html" class="btn-link">Play</a></button>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🐍</div>
+                    <h3>Snake Game</h3>
+                    <p>By: CodingNepal</p>
+                    <!-- <button class="btn btn-primary" onclick="navigateTo('study')">Play</button> -->
+                    <button class="btn btn-primary"><a href="/Snake Game in JavaScript/Snake Game in JavaScript/index.html" class="btn-link">Play</a></button>
+                </div>
+                <div class="card">
+                    <div class="card-icon">⭕❌</div>
+                    <h3>tic-tac-toe</h3>
+                    <p>By: CodingNepal</p>
+                    <!-- <button class="btn btn-primary" onclick="navigateTo('study')">Play</button> -->
+                    <button class="btn btn-primary"><a href="/tic-tac-toe-javascript/tic-tac-toe/index.html" class="btn-link">Play</a></button>
+                </div>
+                <div class="card">
+                    <div class="card-icon">💭</div>
+                    <h3>Word Scramble</h3>
+                    <p>By: CodingNepal</p>
+                    <!-- <button class="btn btn-primary" onclick="navigateTo('study')">Play</button> -->
+                    <button class="btn btn-primary"><a href="/Word Scramble Game/Word Scramble Game/index.html" class="btn-link">Play</a></button>
+                </div>
+                <div class="card">
+                    <div class="card-icon">👩‍💻</div>
+                    <h3>Typing Speed Test</h3>
+                    <p>By: CodingNepal</p>
+                    <!-- <button class="btn btn-primary" onclick="navigateTo('study')">Play</button> -->
+                    <button class="btn btn-primary"><a href="/Typing Speed Test Game in JavaScript/Typing Speed Test Game in JavaScript/index.html" class="btn-link">Play</a></button>
+                </div>
+                
+                <!-- <div class="card">
+                    <div class="card-icon">⏱️</div>
+                    <h3>Focus Timer</h3>
+                    <p>Pomodoro-style study timer</p>
+                    <button class="btn btn-primary" onclick="navigateTo('timer')">Start Timer</button>
+                </div> -->
+            </div>
+        </section>
+
+        <section id="timer" class="content-section">
+            <div class="timer-container">
+                <div class="timer-display">
+                    <svg class="progress-ring" width="300" height="300">
+                        <circle class="progress-ring__circle-bg" stroke="#e9f5ed" stroke-width="10" fill="transparent" r="130" cx="150" cy="150"/>
+                        <circle id="timer-progress" class="progress-ring__circle" stroke="#76c893" stroke-width="10" stroke-dasharray="816.8" stroke-dashoffset="0" stroke-linecap="round" fill="transparent" r="130" cx="150" cy="150"/>
+                    </svg>
+                    <div id="timer-time" class="time-text">25:00</div>
+                </div>
+                <div class="timer-controls">
+                    <button id="timer-start" class="btn btn-primary">Start</button>
+                    <button id="timer-pause" class="btn btn-outline">Pause</button>
+                    <button id="timer-reset" class="btn btn-outline">Reset</button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Remember to rest. Your future patients need you healthy.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

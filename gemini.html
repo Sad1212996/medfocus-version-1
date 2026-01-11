@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedFocus - Study & Wellness for Medics</title>
+    <link rel="stylesheet" href="gemini.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+
+    <main id="main-content">
+        
+        <section id="home" class="content-section active">
+                <div class="card">
+                    <div class="card-icon">⏱️</div>
+                    <h3>Focus Timer</h3>
+                    <p>Pomodoro-style study timer</p>
+                    <button class="btn btn-primary" onclick="navigateTo('timer')">Start Timer</button>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="timer" class="content-section">
+            <div class="timer-container">
+                <div class="timer-display">
+                    <svg class="progress-ring" width="300" height="300">
+                        <circle class="progress-ring__circle-bg" stroke="#e9f5ed" stroke-width="10" fill="transparent" r="130" cx="150" cy="150"/>
+                        <circle id="timer-progress" class="progress-ring__circle" stroke="#76c893" stroke-width="10" stroke-dasharray="816.8" stroke-dashoffset="0" stroke-linecap="round" fill="transparent" r="130" cx="150" cy="150"/>
+                    </svg>
+                    <div id="timer-time" class="time-text">25:00</div>
+                </div>
+                <div class="timer-controls">
+                    <button id="timer-start" class="btn btn-primary">Start</button>
+                    <button id="timer-pause" class="btn btn-outline">Pause</button>
+                    <button id="timer-reset" class="btn btn-outline">Reset</button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Remember to rest. Your future patients need you healthy.</p>
+    </footer>
+
+    <script src="gemini.js"></script>
+</body>
+</html>
